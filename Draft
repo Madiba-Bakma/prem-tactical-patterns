@@ -1,0 +1,25 @@
+prem-tactical-patterns/
+  notebooks/
+    End_to_End_PL_Synthetic_Tactical_System.ipynb
+    CaseStudy_Walkthrough.ipynb
+    Phase1_*.ipynb
+    Phase2_*.ipynb
+    Phase3_*.ipynb
+    Phase4_*.ipynb
+    Phase5_*.ipynb
+    Phase6_*.ipynb
+
+  app/
+    streamlit_app.py
+    streamlit_pitch_dashboard.py
+
+  output/
+    .gitkeep
+
+  data/
+    .gitkeep
+
+  .gitignore
+  requirements.txt
+  README.md
+  LICENSE
